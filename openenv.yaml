@@ -1,0 +1,11 @@
+name: clinical-triage-env
+version: 1.0
+
+entrypoint:
+  file: my_env_v4.py
+  class: MyEnvV4Env
+
+methods:
+  - reset
+  - step
+  - state
